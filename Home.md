@@ -1,7 +1,7 @@
 Welcome to the tekwebproyek wiki!
 ini adalah web pengelola inventaris desa. pembuatan web ditujukan sebagai proyek akhir mk tekweb lanjut
 
-workflow 
+
 ***
 login --> main page --> data peminjaman --> form peminjaman --> form pengembalian 
 
