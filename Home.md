@@ -3,7 +3,7 @@ ini adalah web pengelola inventaris desa. pembuatan web ditujukan sebagai proyek
 
 workflow 
 ***
-login --> menu bar --> data peminjaman --> form peminjaman --> form pengembalian 
+login --> main page --> data peminjaman --> form peminjaman --> form pengembalian 
 
 ***
 
